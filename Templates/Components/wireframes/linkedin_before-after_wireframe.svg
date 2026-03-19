@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <!-- ============================================================
+       TEMPLATE: linkedin_before-after_master_v01.afdesign
+       SIZE: 1080 � 1080 px | PLATFORM: LinkedIn | MODE: data-led
+       ============================================================ -->
+
+  <rect width="1080" height="1080" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1080" height="10" fill="#E94560"/>
+
+  <!-- HEADLINE -->
+  <rect x="80" y="60" width="920" height="90"
+        fill="none" stroke="#1A1A2E" stroke-width="2" stroke-dasharray="12,6" rx="8"/>
+  <text x="540" y="115"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="24" fill="#1A1A2E" text-anchor="middle" opacity="0.5">HEADLINE ZONE (4452pt Bold)</text>
+
+  <!-- BEFORE panel -->
+  <rect id="zone-before" x="80" y="190" width="410" height="480"
+        fill="#F5F5F8" stroke="#B0B0C0" stroke-width="2" stroke-dasharray="12,6" rx="12"/>
+  <text x="285" y="380"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="26" fill="#B0B0C0" text-anchor="middle" opacity="0.6">BEFORE</text>
+  <text x="285" y="440"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="20" fill="#B0B0C0" text-anchor="middle" opacity="0.5">Value / stat (120pt+)</text>
+  <text x="285" y="600"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="18" fill="#B0B0C0" text-anchor="middle" opacity="0.5">Label text</text>
+
+  <!-- Arrow zone -->
+  <text x="540" y="450"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="72" fill="#1A1A2E" text-anchor="middle" opacity="0.3">�</text>
+
+  <!-- AFTER panel -->
+  <rect id="zone-after" x="590" y="190" width="410" height="480"
+        fill="#FFF0F3" stroke="#E94560" stroke-width="2" stroke-dasharray="12,6" rx="12"/>
+  <text x="795" y="380"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="26" fill="#E94560" text-anchor="middle" opacity="0.6">AFTER</text>
+  <text x="795" y="440"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="20" fill="#E94560" text-anchor="middle" opacity="0.5">Value / stat (120pt+)</text>
+  <text x="795" y="600"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="18" fill="#E94560" text-anchor="middle" opacity="0.5">Label text</text>
+
+  <!-- INSIGHT CALLOUT -->
+  <rect x="80" y="710" width="920" height="100"
+        fill="none" stroke="#1A1A2E" stroke-width="2" stroke-dasharray="12,6" rx="8"/>
+  <text x="540" y="768"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="22" fill="#B0B0C0" text-anchor="middle" opacity="0.6">INSIGHT CALLOUT (2832pt Bold)</text>
+
+  <!-- SOURCE -->
+  <rect x="80" y="840" width="800" height="48"
+        fill="none" stroke="#B0B0C0" stroke-width="1.5" stroke-dasharray="8,4" rx="4"/>
+  <text x="480" y="870"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="18" fill="#B0B0C0" text-anchor="middle" opacity="0.6">SOURCE / CITATION</text>
+
+  <!-- LOGO -->
+  <rect x="40" y="1020" width="160" height="48"
+        fill="none" stroke="#E0E0E0" stroke-width="1.5" stroke-dasharray="8,4" rx="4"/>
+  <text x="120" y="1050"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="16" fill="#B0B0C0" text-anchor="middle" opacity="0.6">LOGO</text>
+
+  <rect x="40" y="40" width="1000" height="1000"
+        fill="none" stroke="#E0E0E0" stroke-width="1" stroke-dasharray="4,8" rx="4"/>
+</svg>

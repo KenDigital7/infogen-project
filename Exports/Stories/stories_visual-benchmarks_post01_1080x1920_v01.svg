@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <!-- FINAL EXPORT: POST-005 | Story Vertical | 1080�1920 -->
+  <rect width="1080" height="1920" fill="#1A1A2E"/>
+  <rect x="0" y="0" width="1080" height="10" fill="#E94560"/>
+
+  <!-- Background pattern (subtle) -->
+  <pattern id="dots" width="40" height="40" patternUnits="userSpaceOnUse">
+    <circle cx="20" cy="20" r="1.5" fill="#FFFFFF" opacity="0.05"/>
+  </pattern>
+  <rect width="1080" height="1920" fill="url(#dots)"/>
+
+  <!-- Logo / brand top -->
+  <rect x="60" y="100" width="180" height="56" rx="6" fill="#E94560"/>
+  <text x="150" y="136" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">WHAT IFF</text>
+
+  <!-- Category tag -->
+  <rect x="60" y="480" width="320" height="52" rx="26" fill="none" stroke="#E94560" stroke-width="2"/>
+  <text x="220" y="514" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#E94560" text-anchor="middle">DATA INSIGHT</text>
+
+  <!-- Primary stat -->
+  <text x="540" y="700"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="260" font-weight="bold" fill="#E94560"
+        text-anchor="middle">72%</text>
+
+  <!-- Headline -->
+  <text x="540" y="820"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="52" font-weight="bold" fill="#FFFFFF"
+        text-anchor="middle">of marketers swear</text>
+  <text x="540" y="884"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="52" font-weight="bold" fill="#FFFFFF"
+        text-anchor="middle">by data.</text>
+
+  <!-- Divider -->
+  <line x1="160" y1="940" x2="920" y2="940" stroke="#E94560" stroke-width="2"/>
+
+  <!-- Subhead -->
+  <text x="540" y="1000"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="32" fill="#B0B0C0"
+        text-anchor="middle">Data-driven campaigns outperform</text>
+  <text x="540" y="1046"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="32" fill="#B0B0C0"
+        text-anchor="middle">non-data campaigns by 24 points.</text>
+
+  <!-- Source -->
+  <text x="540" y="1160"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="22" fill="#B0B0C0" font-style="italic"
+        text-anchor="middle">Source: What Iff Research 2026</text>
+
+  <!-- CTA pill -->
+  <rect x="200" y="1640" width="680" height="80" rx="40" fill="#E94560"/>
+  <text x="540" y="1690"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="28" font-weight="bold" fill="#FFFFFF"
+        text-anchor="middle">Follow for more data insights �</text>
+
+  <!-- Bottom safe area label (guides only, not visible in export) -->
+  <text x="540" y="1860"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="18" fill="#FFFFFF" text-anchor="middle" opacity="0.2">bottom safe area</text>
+</svg>

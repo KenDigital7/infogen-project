@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <!-- Background -->
+  <rect width="1080" height="1080" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1080" height="8" fill="#E94560"/>
+
+  <!-- Title -->
+  <text x="80" y="100"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="44"
+        font-weight="bold"
+        fill="#1A1A2E">Engagement Rate by Post Format</text>
+  <text x="80" y="148"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="26"
+        fill="#B0B0C0">Average engagement rate (x times text-only baseline)</text>
+
+  <!-- Bar rows  sorted ascending, top = highest -->
+  <!-- Infographics 3.2  HIGHLIGHT -->
+  <text x="80" y="248" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A2E" dominant-baseline="middle">Infographics</text>
+  <rect x="340" y="226" width="572" height="44" rx="6" fill="#E94560"/>
+  <text x="924" y="248" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#E94560" dominant-baseline="middle">3.2x</text>
+
+  <!-- Carousel 2.8 -->
+  <text x="80" y="328" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A2E" dominant-baseline="middle">Carousel</text>
+  <rect x="340" y="306" width="500" height="44" rx="6" fill="#B0B0C0"/>
+  <text x="852" y="328" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A2E" dominant-baseline="middle">2.8x</text>
+
+  <!-- Video 2.1 -->
+  <text x="80" y="408" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A2E" dominant-baseline="middle">Video</text>
+  <rect x="340" y="386" width="375" height="44" rx="6" fill="#B0B0C0"/>
+  <text x="727" y="408" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A2E" dominant-baseline="middle">2.1x</text>
+
+  <!-- Static Image 1.6 -->
+  <text x="80" y="488" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A2E" dominant-baseline="middle">Static Image</text>
+  <rect x="340" y="466" width="286" height="44" rx="6" fill="#B0B0C0"/>
+  <text x="638" y="488" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A2E" dominant-baseline="middle">1.6x</text>
+
+  <!-- Text-only 1.0 baseline -->
+  <text x="80" y="568" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A2E" dominant-baseline="middle">Text-only</text>
+  <rect x="340" y="546" width="179" height="44" rx="6" fill="#B0B0C0" opacity="0.5"/>
+  <text x="531" y="568" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#B0B0C0" dominant-baseline="middle">1.0x baseline</text>
+
+  <!-- Link Posts 0.7 -->
+  <text x="80" y="648" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A2E" dominant-baseline="middle">Link Posts</text>
+  <rect x="340" y="626" width="125" height="44" rx="6" fill="#B0B0C0" opacity="0.4"/>
+  <text x="477" y="648" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#B0B0C0" dominant-baseline="middle">0.7x</text>
+
+  <!-- Insight callout -->
+  <rect x="80" y="730" width="920" height="120" rx="12" fill="#FFF0F3"/>
+  <text x="120" y="783"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="28"
+        font-weight="bold"
+        fill="#E94560">Infographics get 3.2x more engagement than text-only posts.</text>
+  <text x="120" y="820"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="22"
+        fill="#1A1A2E">Not a coincidence  they're designed to stop the scroll.</text>
+
+  <!-- Source -->
+  <text x="540" y="1020"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="20"
+        fill="#B0B0C0"
+        font-style="italic"
+        text-anchor="middle">Source: What Iff Research (2026)</text>
+
+  <!-- Logo placeholder -->
+  <rect x="40" y="1030" width="120" height="32" rx="4" fill="none" stroke="#E0E0E0" stroke-width="1.5"/>
+  <text x="100" y="1052" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#B0B0C0" text-anchor="middle">LOGO</text>
+</svg>

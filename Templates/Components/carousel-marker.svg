@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="52" viewBox="0 0 200 52">
+  <!-- CAROUSEL SLIDE MARKER COMPONENT
+       Usage: Slide number badge for carousel posts. Place top-right of each slide.
+       Edit the "2 / 6" text after releasing in Affinity.
+  -->
+  <rect width="200" height="52" rx="26" fill="#1A1A2E"/>
+  <text x="100" y="34"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="22"
+        font-weight="bold"
+        fill="#FFFFFF"
+        text-anchor="middle">2 / 6</text>
+</svg>

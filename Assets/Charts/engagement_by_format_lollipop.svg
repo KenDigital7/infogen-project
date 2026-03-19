@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <rect width="1080" height="1080" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1080" height="8" fill="#E94560"/>
+
+  <!-- Title -->
+  <text x="540" y="100"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="42"
+        font-weight="bold"
+        fill="#1A1A2E"
+        text-anchor="middle">Which Format Wins on Engagement?</text>
+  <text x="540" y="148"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="24"
+        fill="#B0B0C0"
+        text-anchor="middle">Engagement rate multiplier vs text-only baseline</text>
+
+  <!-- Lollipop rows  sorted by value descending top-to-bottom -->
+  <!-- Scale: value 0 = x 300, value 3.2 = x 900, px per unit = 187.5 -->
+
+  <!-- Infographics 3.2 HIGHLIGHT -->
+  <text x="290" y="248" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A2E" text-anchor="end" dominant-baseline="middle">Infographics</text>
+  <line x1="300" y1="248" x2="898" y2="248" stroke="#E0E0E0" stroke-width="2" stroke-dasharray="6,4"/>
+  <circle cx="900" cy="248" r="18" fill="#E94560"/>
+  <text x="930" y="248" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#E94560" dominant-baseline="middle">3.2�</text>
+
+  <!-- Carousel 2.8 -->
+  <text x="290" y="338" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A2E" text-anchor="end" dominant-baseline="middle">Carousel</text>
+  <line x1="300" y1="338" x2="823" y2="338" stroke="#E0E0E0" stroke-width="2" stroke-dasharray="6,4"/>
+  <circle cx="825" cy="338" r="16" fill="#B0B0C0"/>
+  <text x="854" y="338" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#B0B0C0" dominant-baseline="middle">2.8�</text>
+
+  <!-- Video 2.1 -->
+  <text x="290" y="428" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A2E" text-anchor="end" dominant-baseline="middle">Video</text>
+  <line x1="300" y1="428" x2="692" y2="428" stroke="#E0E0E0" stroke-width="2" stroke-dasharray="6,4"/>
+  <circle cx="694" cy="428" r="16" fill="#B0B0C0"/>
+  <text x="723" y="428" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#B0B0C0" dominant-baseline="middle">2.1�</text>
+
+  <!-- Static Image 1.6 -->
+  <text x="290" y="518" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A2E" text-anchor="end" dominant-baseline="middle">Static Image</text>
+  <line x1="300" y1="518" x2="598" y2="518" stroke="#E0E0E0" stroke-width="2" stroke-dasharray="6,4"/>
+  <circle cx="600" cy="518" r="16" fill="#B0B0C0"/>
+  <text x="629" y="518" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#B0B0C0" dominant-baseline="middle">1.6�</text>
+
+  <!-- Text-only 1.0 -->
+  <text x="290" y="608" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#B0B0C0" text-anchor="end" dominant-baseline="middle">Text-only</text>
+  <line x1="300" y1="608" x2="486" y2="608" stroke="#E0E0E0" stroke-width="2" stroke-dasharray="6,4"/>
+  <circle cx="488" cy="608" r="14" fill="#E0E0E0"/>
+  <text x="515" y="608" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#B0B0C0" dominant-baseline="middle">1.0� baseline</text>
+
+  <!-- Link Posts 0.7 -->
+  <text x="290" y="698" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#B0B0C0" text-anchor="end" dominant-baseline="middle">Link Posts</text>
+  <line x1="300" y1="698" x2="429" y2="698" stroke="#E0E0E0" stroke-width="2" stroke-dasharray="6,4"/>
+  <circle cx="431" cy="698" r="13" fill="#E0E0E0"/>
+  <text x="457" y="698" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#B0B0C0" dominant-baseline="middle">0.7�</text>
+
+  <!-- Insight callout -->
+  <rect x="80" y="790" width="920" height="100" rx="12" fill="#FFF0F3"/>
+  <text x="540" y="833"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="28"
+        font-weight="bold"
+        fill="#E94560"
+        text-anchor="middle">Infographics outperform every other format.</text>
+  <text x="540" y="868"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="22"
+        fill="#1A1A2E"
+        text-anchor="middle">3.2x more engagement than text-only posts.</text>
+
+  <!-- Source -->
+  <text x="540" y="1020"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="20"
+        fill="#B0B0C0"
+        font-style="italic"
+        text-anchor="middle">Source: What Iff Research (2026)</text>
+
+  <rect x="40" y="1030" width="120" height="32" rx="4" fill="none" stroke="#E0E0E0" stroke-width="1.5"/>
+  <text x="100" y="1052" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#B0B0C0" text-anchor="middle">LOGO</text>
+</svg>

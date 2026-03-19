@@ -1,0 +1,65 @@
+---
+description: SVG asset standards for vector graphics in Charts, Templates, and Exports
+globs: "**/Assets/**/*.svg"
+alwaysApply: false
+---
+
+# SVG Asset Standards
+
+This repo relies on hand-edited and generated SVG assets. All SVGs must remain editable in Affinity Designer and preserve vector fidelity.
+
+## Required Attributes
+
+- Every `<svg>` element **must have** a `viewBox` attribute. Do not omit it.
+- Keep `width` and `height` optional; `viewBox` is the source of truth for scaling.
+- Prefer standard SVG namespace: `xmlns="http://www.w3.org/2000/svg"`
+
+## Structural Guidelines
+
+- Use simple groups (`<g>`), primitives (`<rect>`, `<circle>`, `<path>`, `<text>`), and basic transforms only.
+- Do not embed raster images or binary data (PNG, JPG as base64) unless explicitly required.
+- Avoid nested `<defs>` or complex filter/mask chains; keep the asset editable in Affinity.
+- Text elements should use basic attributes (`font-family`, `font-size`, `fill`); let Affinity handle advanced typography.
+
+## Color & Branding
+
+- All hex colors must match approved values in [`Branding/Colors/palette.json`](../../Branding/Colors/palette.json):
+  - `#1A1A2E` (Accent/Primary)
+  - `#E94560` (Highlight/CTA)
+  - `#B0B0C0` (Neutral)
+  - `#FFFFFF` (Background)
+- Do not introduce new hex values without palette update.
+- Maximum two colors per chart SVG (one for highlight, one for neutral or accent).
+
+## Naming Compliance
+
+File names must follow [`Docs/Workflow/naming-conventions.md`](../../Docs/Workflow/naming-conventions.md):
+
+- Lowercase and hyphens only: `my-chart.svg` not `MyChart.svg`
+- Include version suffix: `_v01`, `_v02`, etc.
+- For charts: `topic_chart-type_platform_variant_vNN.svg`
+  - Example: `social-engagement_ranked-bar_linkedin_v01.svg`
+- For templates: `platform_post-type_master_vNN.svg`
+  - Example: `linkedin_big-number_master_v01.afdesign`
+
+## Example: Good SVG
+
+```xml
+<svg viewBox="0 0 1080 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1080" height="1080" fill="#FFFFFF"/>
+  <text x="540" y="300" text-anchor="middle" font-size="72" fill="#E94560">
+    42%
+  </text>
+  <text x="540" y="400" text-anchor="middle" font-size="24" fill="#1A1A2E">
+    Growth Rate
+  </text>
+</svg>
+```
+
+## When Adding New SVGs
+
+1. Check naming convention first
+2. Verify palette colors only
+3. Use simple vector shapes
+4. Test in Affinity Designer to confirm editability
+5. Include `viewBox` for responsive scaling

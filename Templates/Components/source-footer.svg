@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="50" viewBox="0 0 1000 50">
+  <!-- SOURCE FOOTER COMPONENT
+       Usage: Place at bottom of any post template.
+       Edit the source text after releasing in Affinity.
+       Height: 50px | Width: 1000px (fits inside 1080px with 40px margins)
+  -->
+  <line x1="0" y1="0" x2="1000" y2="0" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="0" y="34"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="18"
+        font-style="italic"
+        fill="#B0B0C0">Source: [Replace with citation short form]</text>
+</svg>

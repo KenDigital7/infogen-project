@@ -1,0 +1,12 @@
+{
+  "accent":      "#1A1A2E",
+  "highlight":   "#E94560",
+  "neutral":     "#B0B0C0",
+  "background":  "#FFFFFF",
+  "text_dark":   "#1A1A2E",
+  "text_light":  "#FFFFFF",
+  "font_family": "sans-serif",
+  "font_size_headline": 52,
+  "font_size_label":    18,
+  "font_size_source":   14
+}

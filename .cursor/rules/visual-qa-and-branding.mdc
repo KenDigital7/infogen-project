@@ -1,0 +1,103 @@
+---
+description: Visual QA standards and brand adherence rules
+globs: "**/Templates/**/*.svg"
+alwaysApply: false
+---
+
+# Visual QA and Branding Standards
+
+All visual assets must pass the QA checklist and maintain brand consistency. Review [`Docs/Workflow/qa-checklist.md`](../../Docs/Workflow/qa-checklist.md) and [`Branding/Colors/palette.md`](../../Branding/Colors/palette.md) before approval.
+
+## Design Principles
+
+### One Focal Point Per Asset
+
+Every infographic must have exactly **one** dominant visual element:
+- A chart (big number, bar, donut)
+- A stat or comparison
+- A highlighted image or callout
+
+Secondary elements (labels, source citation, logo) support but do not compete.
+
+### Color Discipline
+
+- **Maximum two colors per chart**: one for highlight/primary, one for neutral/secondary
+- All hex values must be from [`Branding/Colors/palette.md`](../../Branding/Colors/palette.md):
+  - `#1A1A2E` — Accent/Primary (dark backgrounds, headlines)
+  - `#E94560` — Highlight/CTA (the stat you want readers to notice)
+  - `#B0B0C0` — Neutral (secondary labels, baseline, inactive)
+  - `#FFFFFF` — Background
+- No off-brand hex values. If you need a new color, update `Branding/Colors/palette.md` and `palette.json` first.
+
+### Text Readability & Accessibility
+
+- Test readability at **mobile feed size** (375px width equivalent)
+- **WCAG AA minimum** for body text and labels:
+  - Dark text on light: minimum 4.5:1 contrast ratio
+  - Light text on dark: minimum 4.5:1 contrast ratio
+- Headline text can be slightly lighter but must remain legible
+- Example approved combos:
+  - `#E94560` (Highlight) on `#FFFFFF` (Background) ✓ high contrast
+  - `#1A1A2E` (Accent) on `#FFFFFF` (Background) ✓ very high contrast
+  - `#B0B0C0` (Neutral) on `#FFFFFF` (Background) ✓ meets AA
+  - `#FFFFFF` (Text Light) on `#E94560` (Highlight) ✓ high contrast
+
+### Data Accuracy & Citation
+
+From [`Docs/Workflow/qa-checklist.md`](../../Docs/Workflow/qa-checklist.md):
+
+- Every number on screen must match a verified row in `Content/claims.csv`
+- Source citation **must be present**, even if abbreviated
+- Do not overclaim, round up, or misrepresent data
+- Confidence level must be `high` or `medium`; `low` requires explicit caveat
+
+### Copy & Messaging
+
+- Hook (headline) must read as a standalone sentence — no jargon, no vague subject
+- Subhead must directly support and extend the hook
+- CTA text present if the template includes a CTA zone
+- Logo/brand mark in correct position and size per brand guidelines
+
+## Export Compliance
+
+Before marking `status = exported` in `Content/posts.csv`:
+
+- [ ] Dimensions match platform spec:
+  - LinkedIn: `1080×1080` or `1080×1350` px
+  - Instagram: `1080×1080` or `1080×1350` px
+  - Stories: `1080×1920` px
+  - X: `1200×675` px
+- [ ] PNG exported at 2x or higher resolution
+- [ ] File saved to correct `Exports/{Platform}/` folder
+- [ ] Filename follows [`Docs/Workflow/naming-conventions.md`](../../Docs/Workflow/naming-conventions.md):
+  - Pattern: `platform_topic_postNN_WxH_vNN.png`
+  - Example: `linkedin_social-engagement_post01_1080x1080_v01.png`
+
+## Image Usage (if applicable)
+
+- Source from `Images/Processed/` only, never `Images/Raw/`
+- Image must have registry entry in `Images/Processed/image-registry.csv`
+- Usage rights confirmed: `owned`, `licensed`, `stock-free`, `stock-paid`, or `creative-commons`
+- If `attribution_required = yes`, attribution text must be on-asset
+- Orientation must match artboard format
+
+## Sign-off Checklist
+
+Before approval, confirm:
+
+| Check | Status |
+|-------|--------|
+| Data accurate (matches `claims.csv`) | ✓ |
+| Copy clear (hook + subhead support story) | ✓ |
+| Visual (one focal point, max two colors, WCAG AA contrast) | ✓ |
+| Citation present | ✓ |
+| Export dimensions correct | ✓ |
+| Palette colors only | ✓ |
+| Logo/brand mark correct | ✓ |
+
+## When in Doubt
+
+Refer to:
+1. [`Docs/Workflow/qa-checklist.md`](../../Docs/Workflow/qa-checklist.md) — complete visual QA
+2. [`Branding/Colors/palette.md`](../../Branding/Colors/palette.md) — approved colors
+3. [`Docs/Workflow/naming-conventions.md`](../../Docs/Workflow/naming-conventions.md) — file naming

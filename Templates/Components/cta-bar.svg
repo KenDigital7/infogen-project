@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="80" viewBox="0 0 680 80">
+  <!-- CTA BAR COMPONENT
+       Usage: Place near bottom of post. Edit CTA text after releasing.
+       Rounded pill shape. Highlight accent colour.
+  -->
+  <rect width="680" height="80" rx="40" fill="#E94560"/>
+  <text x="340" y="48"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="28"
+        font-weight="bold"
+        fill="#FFFFFF"
+        text-anchor="middle"
+        dominant-baseline="middle">Follow for more data-backed insights �</text>
+</svg>

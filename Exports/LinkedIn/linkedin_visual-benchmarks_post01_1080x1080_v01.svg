@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <!-- FINAL EXPORT: POST-001 | Big Number | LinkedIn 1080�1080
+       Replace LOGO placeholder with actual logo file before final PNG export.
+       Export at 2� via Affinity Export Persona for 2160�2160 feed quality.
+  -->
+  <rect width="1080" height="1080" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1080" height="10" fill="#E94560"/>
+
+  <text x="540" y="440"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="300" font-weight="bold" fill="#E94560"
+        text-anchor="middle" dominant-baseline="middle">72%</text>
+
+  <line x1="120" y1="540" x2="960" y2="540" stroke="#F0F0F0" stroke-width="2"/>
+
+  <text x="540" y="620"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="42" font-weight="bold" fill="#1A1A2E"
+        text-anchor="middle">of marketers swear by data.</text>
+  <text x="540" y="678"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="42" font-weight="bold" fill="#1A1A2E"
+        text-anchor="middle">Here's what the rest are missing.</text>
+
+  <text x="540" y="758"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="28" fill="#B0B0C0"
+        text-anchor="middle">Data-driven campaigns outperform by 24 percentage points.</text>
+
+  <!-- Insight tag -->
+  <rect x="340" y="820" width="400" height="52" rx="26" fill="#FFF0F3"/>
+  <rect x="340" y="820" width="400" height="52" rx="26" fill="none" stroke="#E94560" stroke-width="2"/>
+  <text x="540" y="854"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="22" font-weight="bold" fill="#E94560"
+        text-anchor="middle">WHAT IFF RESEARCH 2026</text>
+
+  <text x="540" y="1020"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="20" fill="#B0B0C0" font-style="italic"
+        text-anchor="middle">Source: What Iff Research, Visual Content Benchmarks 2026, p.12</text>
+
+  <!-- Logo placeholder  replace with Branding/Logos/logo_primary_colour.svg -->
+  <rect x="40" y="1024" width="160" height="44" rx="4" fill="#1A1A2E"/>
+  <text x="120" y="1052"
+        font-family="Arial, Helvetica, sans-serif" font-size="18"
+        font-weight="bold" fill="#FFFFFF" text-anchor="middle">WHAT IFF</text>
+</svg>

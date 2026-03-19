@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <!-- ============================================================
+       TEMPLATE: carousel_report-summary_master_v01.afpub
+       SLIDE 01  COVER
+       SIZE: 1080 � 1080 px | PLATFORM: LinkedIn/Instagram | MODE: data-led
+       ============================================================
+       Build in Affinity Publisher. Each slide = one page.
+       Pages: Cover, Insight 15, Summary/CTA
+       ============================================================ -->
+
+  <rect width="1080" height="1080" fill="#1A1A2E"/>
+  <rect x="0" y="0" width="1080" height="10" fill="#E94560"/>
+
+  <!-- COVER: Report title area -->
+  <rect id="zone-eyebrow" x="80" y="200" width="920" height="60"
+        fill="none" stroke="#E94560" stroke-width="2" stroke-dasharray="10,5" rx="4"/>
+  <text x="540" y="238"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="22" fill="#E94560" text-anchor="middle" opacity="0.7">EYEBROW / CATEGORY TAG (2226pt, Highlight colour)</text>
+
+  <!-- COVER HEADLINE -->
+  <rect id="zone-headline" x="80" y="290" width="920" height="300"
+        fill="none" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="12,6" rx="8"/>
+  <text x="540" y="420"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="28" fill="#FFFFFF" text-anchor="middle" opacity="0.6">HEADLINE ZONE</text>
+  <text x="540" y="464"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="22" fill="#FFFFFF" text-anchor="middle" opacity="0.4">6080pt ExtraBold, white, max 3 lines</text>
+  <text x="540" y="508"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="20" fill="#B0B0C0" text-anchor="middle" opacity="0.4">e.g. "5 Stats That Should Change Your Content Strategy"</text>
+
+  <!-- COVER SUBHEAD -->
+  <rect id="zone-subhead" x="80" y="620" width="920" height="80"
+        fill="none" stroke="#B0B0C0" stroke-width="1.5" stroke-dasharray="8,4" rx="6"/>
+  <text x="540" y="666"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="22" fill="#B0B0C0" text-anchor="middle" opacity="0.6">SUBHEAD / REPORT NAME (24pt, neutral)</text>
+
+  <!-- SWIPE PROMPT -->
+  <text x="540" y="820"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="22" fill="#B0B0C0" text-anchor="middle" opacity="0.5">Swipe � to explore the data</text>
+  <text x="620" y="820"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="28" fill="#E94560" text-anchor="middle" opacity="0.6">:</text>
+
+  <!-- SOURCE -->
+  <rect id="zone-source" x="80" y="900" width="700" height="46"
+        fill="none" stroke="#B0B0C0" stroke-width="1" stroke-dasharray="6,4" rx="4"/>
+  <text x="440" y="930"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="18" fill="#B0B0C0" text-anchor="middle" opacity="0.5">SOURCE / REPORT CITATION</text>
+
+  <!-- LOGO -->
+  <rect id="zone-logo" x="880" y="900" width="160" height="48"
+        fill="none" stroke="#E0E0E0" stroke-width="1.5" stroke-dasharray="8,4" rx="4"/>
+  <text x="960" y="930"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="16" fill="#B0B0C0" text-anchor="middle" opacity="0.6">LOGO</text>
+
+  <!-- Page indicator -->
+  <text x="540" y="1050"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="18" fill="#B0B0C0" text-anchor="middle" opacity="0.4">1 / 6  duplicate this layout for data slides, adjust zone fills per slide</text>
+
+  <rect x="40" y="40" width="1000" height="1000"
+        fill="none" stroke="#FFFFFF" stroke-width="1" stroke-dasharray="4,8" rx="4" opacity="0.1"/>
+</svg>

@@ -1,0 +1,91 @@
+<svg width="1080" height="1350" viewBox="0 0 1080 1350" xmlns="http://www.w3.org/2000/svg">
+  <title>IFF — Myth 2: Essentials</title>
+
+  <!-- ░░ BACKGROUND ░░ -->
+  <rect width="1080" height="1350" fill="#1A1A2E"/>
+
+  <!-- Large faint background circle: bottom-right for texture -->
+  <circle cx="960" cy="900" r="580" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.04"/>
+  <circle cx="960" cy="900" r="460" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.03"/>
+
+  <!-- ░░ TOP STRIPE ░░ -->
+  <rect x="0" y="0" width="1080" height="10" fill="#E94560"/>
+
+  <!-- ░░ EYEBROW PILL ░░ -->
+  <rect x="60" y="38" width="234" height="52" rx="26" fill="#E94560"/>
+  <text x="177" y="72" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-weight="bold"
+        font-size="20" letter-spacing="3" fill="#FFFFFF">MYTH BUSTED</text>
+
+  <!-- Hashtag top-right -->
+  <text x="1020" y="72" text-anchor="end"
+        font-family="Arial, Helvetica, sans-serif" font-size="22"
+        fill="#E94560" opacity="0.85">#WHATIFF</text>
+
+  <!-- ░░ OPENING STATEMENT ░░ -->
+  <text x="80" y="180"
+        font-family="Arial, Helvetica, sans-serif" font-weight="bold"
+        font-size="66" fill="#FFFFFF">PEOPLE KNOW</text>
+  <text x="80" y="260"
+        font-family="Arial, Helvetica, sans-serif" font-weight="bold"
+        font-size="66" fill="#FFFFFF">WHAT THEY NEED.</text>
+
+  <!-- Subtext below statement -->
+  <text x="80" y="316"
+        font-family="Arial, Helvetica, sans-serif" font-size="30"
+        fill="#B0B0C0">Participants overwhelmingly used funds for essentials.</text>
+
+  <!-- Section divider -->
+  <rect x="80" y="346" width="920" height="3" fill="#E94560"/>
+
+  <!-- ░░ ITEM 1: GROCERIES ░░ -->
+  <rect x="0" y="366" width="14" height="160" fill="#E94560"/>
+  <text x="96" y="488"
+        font-family="'Arial Black', Impact, Arial, sans-serif"
+        font-weight="900" font-size="108" fill="#FFFFFF">GROCERIES</text>
+  <text x="96" y="536"
+        font-family="Arial, Helvetica, sans-serif" font-size="28"
+        fill="#B0B0C0">Food, household supplies, basic nutrition</text>
+
+  <!-- ░░ ITEM 2: RENT ░░ -->
+  <rect x="0" y="578" width="14" height="160" fill="#E94560"/>
+  <text x="96" y="700"
+        font-family="'Arial Black', Impact, Arial, sans-serif"
+        font-weight="900" font-size="108" fill="#FFFFFF">RENT</text>
+  <text x="96" y="748"
+        font-family="Arial, Helvetica, sans-serif" font-size="28"
+        fill="#B0B0C0">Housing security for families</text>
+
+  <!-- ░░ ITEM 3: CHILDCARE ░░ -->
+  <rect x="0" y="790" width="14" height="160" fill="#E94560"/>
+  <text x="96" y="912"
+        font-family="'Arial Black', Impact, Arial, sans-serif"
+        font-weight="900" font-size="108" fill="#FFFFFF">CHILDCARE</text>
+  <text x="96" y="960"
+        font-family="Arial, Helvetica, sans-serif" font-size="28"
+        fill="#B0B0C0">Time to work — not just to survive</text>
+
+  <!-- Closing divider -->
+  <rect x="80" y="1010" width="920" height="3" fill="#E94560" opacity="0.35"/>
+
+  <!-- ░░ CLOSING STATEMENT ░░ -->
+  <text x="540" y="1090" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-size="36"
+        fill="#FFFFFF">Guaranteed income trusts people to know</text>
+  <text x="540" y="1136" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-size="36"
+        fill="#FFFFFF">what they need most.</text>
+
+  <text x="540" y="1200" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-size="30"
+        fill="#E94560">No strings attached. No middleman.</text>
+
+  <!-- ░░ FOOTER ░░ -->
+  <rect x="60" y="1272" width="960" height="1" fill="#FFFFFF" opacity="0.12"/>
+  <text x="540" y="1318" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-style="italic"
+        font-size="22" fill="#B0B0C0">Source: Chicago Future Fund Pilot Data  ·  @eatorgchicago</text>
+
+  <!-- ░░ BOTTOM STRIPE ░░ -->
+  <rect x="0" y="1340" width="1080" height="10" fill="#E94560"/>
+</svg>

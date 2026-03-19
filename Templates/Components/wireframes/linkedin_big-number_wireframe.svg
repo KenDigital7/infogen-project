@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <!-- ============================================================
+       TEMPLATE: linkedin_big-number_master_v01.afdesign
+       SIZE: 1080 � 1080 px | PLATFORM: LinkedIn | MODE: data-led
+       ============================================================
+       LAYER ORDER (bottom to top):
+         [group] background
+         [group] brand
+         [group] chart           � place big-number SVG here
+         [group] headline
+         [group] body
+         [group] source
+       ============================================================ -->
+
+  <!-- [group] background -->
+  <rect id="background-fill" width="1080" height="1080" fill="#FFFFFF"/>
+  <!-- Accent top bar (brand layer) -->
+  <rect id="brand-accent-bar" x="0" y="0" width="1080" height="10" fill="#E94560"/>
+
+  <!-- Zone guide: STAT (centred, upper half) -->
+  <rect id="zone-stat" x="80" y="160" width="920" height="360"
+        fill="none" stroke="#E94560" stroke-width="2" stroke-dasharray="12,6" rx="8"/>
+  <text x="540" y="340"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="32" fill="#E94560" text-anchor="middle"
+        opacity="0.5">STAT ZONE
+Place big-number SVG here
+(120200pt stat value)</text>
+
+  <!-- Zone guide: HEADLINE -->
+  <rect id="zone-headline" x="80" y="560" width="920" height="120"
+        fill="none" stroke="#1A1A2E" stroke-width="2" stroke-dasharray="12,6" rx="8"/>
+  <text x="540" y="628"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="26" fill="#1A1A2E" text-anchor="middle"
+        opacity="0.5">HEADLINE ZONE  hook text (6070pt Bold)</text>
+
+  <!-- Zone guide: BODY / SUBHEAD -->
+  <rect id="zone-body" x="80" y="700" width="920" height="80"
+        fill="none" stroke="#1A1A2E" stroke-width="2" stroke-dasharray="12,6" rx="8"/>
+  <text x="540" y="747"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="22" fill="#B0B0C0" text-anchor="middle"
+        opacity="0.6">SUBHEAD / BODY ZONE (2428pt Regular)</text>
+
+  <!-- Divider guide -->
+  <line x1="80" y1="540" x2="1000" y2="540" stroke="#E0E0E0" stroke-width="1.5" stroke-dasharray="6,4"/>
+
+  <!-- Zone guide: SOURCE -->
+  <rect id="zone-source" x="80" y="900" width="800" height="50"
+        fill="none" stroke="#B0B0C0" stroke-width="1.5" stroke-dasharray="8,4" rx="4"/>
+  <text x="480" y="930"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="18" fill="#B0B0C0" text-anchor="middle"
+        opacity="0.6">SOURCE / CITATION ZONE (1820pt Italic)</text>
+
+  <!-- Zone guide: LOGO (brand) -->
+  <rect id="zone-logo" x="40" y="1020" width="160" height="48"
+        fill="none" stroke="#E0E0E0" stroke-width="1.5" stroke-dasharray="8,4" rx="4"/>
+  <text x="120" y="1050"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="16" fill="#B0B0C0" text-anchor="middle"
+        opacity="0.6">LOGO</text>
+
+  <!-- Safe margins guide -->
+  <rect x="40" y="40" width="1000" height="1000"
+        fill="none" stroke="#E0E0E0" stroke-width="1" stroke-dasharray="4,8" rx="4"/>
+
+  <!-- Legend -->
+  <rect x="820" y="920" width="240" height="120" rx="8" fill="#F8F8FA"/>
+  <text x="940" y="946" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#B0B0C0" text-anchor="middle" font-weight="bold">LEGEND</text>
+  <line x1="834" y1="960" x2="855" y2="960" stroke="#E94560" stroke-width="2" stroke-dasharray="8,4"/>
+  <text x="870" y="964" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#B0B0C0">Stat zone</text>
+  <line x1="834" y1="982" x2="855" y2="982" stroke="#1A1A2E" stroke-width="2" stroke-dasharray="8,4"/>
+  <text x="870" y="986" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#B0B0C0">Text zone</text>
+  <line x1="834" y1="1004" x2="855" y2="1004" stroke="#E0E0E0" stroke-width="1" stroke-dasharray="4,8"/>
+  <text x="870" y="1008" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#B0B0C0">Safe margin</text>
+</svg>

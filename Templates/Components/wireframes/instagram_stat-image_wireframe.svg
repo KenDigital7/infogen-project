@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+  <!-- ============================================================
+       TEMPLATE: instagram_stat-image_master_v01.afdesign
+       SIZE: 1080 � 1350 px | PLATFORM: Instagram | MODE: hybrid
+       ============================================================
+       IMAGE-LED layout: full-bleed image, stat and text overlaid
+       ============================================================ -->
+
+  <rect width="1080" height="1350" fill="#F8F8FA"/>
+  <rect x="0" y="0" width="1080" height="10" fill="#E94560"/>
+
+  <!-- IMAGE ZONE (full bleed, upper ~65%) -->
+  <rect id="zone-image" x="0" y="0" width="1080" height="880"
+        fill="#E0E0E0" stroke="#E94560" stroke-width="3" stroke-dasharray="12,6"/>
+  <text x="540" y="400"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="30" fill="#B0B0C0" text-anchor="middle" opacity="0.7">IMAGE ZONE (full bleed)</text>
+  <text x="540" y="440"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="22" fill="#B0B0C0" text-anchor="middle" opacity="0.6">Place from Images/Processed/</text>
+  <text x="540" y="476"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="20" fill="#B0B0C0" text-anchor="middle" opacity="0.5">Recommended: portrait (1080�1350 source)</text>
+
+  <!-- Gradient overlay hint -->
+  <defs>
+    <linearGradient id="overlay" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="40%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#1A1A2E" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1080" height="880" fill="url(#overlay)" opacity="0.4"/>
+
+  <!-- STAT OVERLAY on image -->
+  <rect id="zone-stat-overlay" x="60" y="660" width="580" height="180"
+        fill="none" stroke="#E94560" stroke-width="2" stroke-dasharray="12,6" rx="8"/>
+  <text x="350" y="745"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="26" fill="#E94560" text-anchor="middle" opacity="0.7">STAT OVERLAY (120160pt Bold)</text>
+  <text x="350" y="800"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="20" fill="#E94560" text-anchor="middle" opacity="0.5">White or Highlight colour on dark image</text>
+
+  <!-- TEXT PANEL (lower ~35%) -->
+  <rect id="zone-text-panel" x="0" y="880" width="1080" height="470"
+        fill="#1A1A2E" stroke="none"/>
+
+  <!-- HEADLINE in text panel -->
+  <rect id="zone-headline" x="60" y="920" width="960" height="130"
+        fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-dasharray="10,5" rx="6"/>
+  <text x="540" y="978"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="26" fill="#FFFFFF" text-anchor="middle" opacity="0.5">HEADLINE ZONE (4052pt Bold, white)</text>
+  <text x="540" y="1020"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="20" fill="#FFFFFF" text-anchor="middle" opacity="0.4">2 lines max</text>
+
+  <!-- BODY in text panel -->
+  <rect id="zone-body" x="60" y="1075" width="960" height="80"
+        fill="none" stroke="#B0B0C0" stroke-width="1.5" stroke-dasharray="8,4" rx="6"/>
+  <text x="540" y="1123"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="22" fill="#B0B0C0" text-anchor="middle" opacity="0.6">SUBHEAD / BODY (2226pt, neutral)</text>
+
+  <!-- SOURCE -->
+  <rect id="zone-source" x="60" y="1180" width="780" height="46"
+        fill="none" stroke="#B0B0C0" stroke-width="1.5" stroke-dasharray="6,4" rx="4"/>
+  <text x="450" y="1210"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="18" fill="#B0B0C0" text-anchor="middle" opacity="0.6">SOURCE (1820pt Italic, neutral)</text>
+
+  <!-- CTA -->
+  <rect id="zone-cta" x="60" y="1252" width="480" height="60"
+        fill="none" stroke="#E94560" stroke-width="1.5" stroke-dasharray="8,4" rx="30"/>
+  <text x="300" y="1288"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="22" fill="#E94560" text-anchor="middle" opacity="0.7">CTA ZONE (optional)</text>
+
+  <!-- LOGO -->
+  <rect id="zone-logo" x="880" y="1262" width="160" height="48"
+        fill="none" stroke="#E0E0E0" stroke-width="1.5" stroke-dasharray="8,4" rx="4"/>
+  <text x="960" y="1292"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="16" fill="#B0B0C0" text-anchor="middle" opacity="0.6">LOGO</text>
+
+  <!-- Safe margin -->
+  <rect x="40" y="40" width="1000" height="1270"
+        fill="none" stroke="#E0E0E0" stroke-width="1" stroke-dasharray="4,8" rx="4"/>
+</svg>

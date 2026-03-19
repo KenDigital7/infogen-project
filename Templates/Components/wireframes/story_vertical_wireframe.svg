@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <!-- ============================================================
+       TEMPLATE: story_vertical_master_v01.afdesign
+       SIZE: 1080 � 1920 px | PLATFORM: Stories/Reels | MODE: hybrid
+       ============================================================ -->
+
+  <rect width="1080" height="1920" fill="#1A1A2E"/>
+
+  <!-- IMAGE ZONE (full bleed background) -->
+  <rect id="zone-image" x="0" y="0" width="1080" height="1920"
+        fill="#2A2A3E" stroke="#E94560" stroke-width="3" stroke-dasharray="12,6"/>
+  <text x="540" y="700"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="30" fill="#B0B0C0" text-anchor="middle" opacity="0.6">BACKGROUND IMAGE ZONE</text>
+  <text x="540" y="740"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="22" fill="#B0B0C0" text-anchor="middle" opacity="0.5">Full-bleed, 1080�1920 source</text>
+  <text x="540" y="776"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="20" fill="#B0B0C0" text-anchor="middle" opacity="0.4">Use dark or desaturated images for text legibility</text>
+
+  <!-- Gradient overlay -->
+  <defs>
+    <linearGradient id="storyOverlay" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1A1A2E" stop-opacity="0.4"/>
+      <stop offset="60%" stop-color="#1A1A2E" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#1A1A2E" stop-opacity="0.8"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1080" height="1920" fill="url(#storyOverlay)"/>
+
+  <!-- BRAND/LOGO top zone (safe area for profile indicator) -->
+  <rect id="zone-brand-top" x="60" y="120" width="200" height="70"
+        fill="none" stroke="#E0E0E0" stroke-width="1.5" stroke-dasharray="8,4" rx="4"/>
+  <text x="160" y="162"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="16" fill="#E0E0E0" text-anchor="middle" opacity="0.7">LOGO</text>
+
+  <!-- STAT (large, centred) -->
+  <rect id="zone-stat" x="80" y="580" width="920" height="300"
+        fill="none" stroke="#E94560" stroke-width="2" stroke-dasharray="12,6" rx="12"/>
+  <text x="540" y="720"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="30" fill="#E94560" text-anchor="middle" opacity="0.7">STAT ZONE</text>
+  <text x="540" y="768"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="22" fill="#E94560" text-anchor="middle" opacity="0.5">160200pt ExtraBold, Highlight colour</text>
+
+  <!-- HEADLINE -->
+  <rect id="zone-headline" x="80" y="920" width="920" height="160"
+        fill="none" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="12,6" rx="8"/>
+  <text x="540" y="998"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="28" fill="#FFFFFF" text-anchor="middle" opacity="0.6">HEADLINE ZONE</text>
+  <text x="540" y="1040"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="22" fill="#FFFFFF" text-anchor="middle" opacity="0.5">4456pt Bold  max 3 lines</text>
+
+  <!-- BODY -->
+  <rect id="zone-body" x="80" y="1120" width="920" height="100"
+        fill="none" stroke="#B0B0C0" stroke-width="1.5" stroke-dasharray="8,4" rx="6"/>
+  <text x="540" y="1178"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="22" fill="#B0B0C0" text-anchor="middle" opacity="0.6">SUBHEAD / BODY (2428pt, neutral)</text>
+
+  <!-- SOURCE -->
+  <rect id="zone-source" x="80" y="1260" width="700" height="50"
+        fill="none" stroke="#B0B0C0" stroke-width="1.5" stroke-dasharray="6,4" rx="4"/>
+  <text x="430" y="1292"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="18" fill="#B0B0C0" text-anchor="middle" opacity="0.6">SOURCE / CITATION</text>
+
+  <!-- CTA (lower safe zone) -->
+  <rect id="zone-cta" x="200" y="1640" width="680" height="80"
+        fill="none" stroke="#E94560" stroke-width="2" stroke-dasharray="8,4" rx="40"/>
+  <text x="540" y="1688"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="26" fill="#E94560" text-anchor="middle" opacity="0.7">CTA ZONE (optional)</text>
+
+  <!-- Bottom safe area indicator -->
+  <rect x="60" y="1780" width="960" height="100" rx="8"
+        fill="#FFFFFF" opacity="0.05"/>
+  <text x="540" y="1840"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="18" fill="#B0B0C0" text-anchor="middle" opacity="0.5">BOTTOM SAFE AREA  keep content above here</text>
+
+  <!-- Safe margin guide -->
+  <rect x="40" y="40" width="1000" height="1840"
+        fill="none" stroke="#FFFFFF" stroke-width="1" stroke-dasharray="4,8" rx="4" opacity="0.15"/>
+</svg>

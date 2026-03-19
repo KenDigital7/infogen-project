@@ -1,0 +1,132 @@
+---
+description: Export folder structure, file naming, and versioning standards
+globs: "**/Assets/**/*"
+alwaysApply: false
+---
+
+# Export and Naming Standards
+
+All assets must follow strict naming conventions and be placed in correct destination folders. See [`Docs/Workflow/naming-conventions.md`](../../Docs/Workflow/naming-conventions.md) for the complete reference.
+
+## Folder Destinations
+
+- **Charts (generated)**: `Assets/Charts/` — SVG outputs from `Scripts/build_charts.py`
+- **Templates**: `Templates/Components/` — reusable SVG building blocks and masters
+- **Template Masters**: `Templates/Affinity/` — `.afdesign` and `.afpub` template files
+- **Final Exports**: `Exports/{Platform}/` where Platform is `LinkedIn`, `Instagram`, `X`, or `Stories`
+- **Raw Images**: `Images/Raw/` — source images before processing
+- **Processed Images**: `Images/Processed/` — edited, cropped, or optimized images
+- **Data**: `Data/Processed/` — cleaned CSV files ready for chart generation
+
+## Naming Pattern Reference
+
+### Chart SVGs
+Pattern: `topic_chart-type_platform_variant_vNN.svg`
+
+```
+social-engagement_ranked-bar_linkedin_v01.svg
+ai-adoption_big-number_all_v01.svg
+growth-rate_before-after_linkedin_portrait_v01.svg
+```
+
+| Component | Rules | Examples |
+|-----------|-------|----------|
+| `topic` | lowercase, hyphens, short slug | `social-engagement`, `ai-adoption` |
+| `chart-type` | from approved list | `big-number`, `ranked-bar`, `before-after`, `donut`, `slope`, `lollipop` |
+| `platform` | `linkedin`, `instagram`, `x`, `stories`, or `all` | — |
+| `variant` | optional, lowercase | `dark`, `light`, `square`, `portrait` |
+| `vNN` | always present | `v01`, `v02` |
+
+### Affinity Master Files
+Pattern: `platform_post-type_master_vNN.afdesign` or `.afpub`
+
+```
+linkedin_big-number_master_v01.afdesign
+instagram_stat-image_master_v01.afdesign
+carousel_report-summary_master_v01.afpub
+```
+
+### Final Export Files
+Pattern: `platform_topic_postNN_WxH_vNN.png`
+
+```
+linkedin_social-engagement_post01_1080x1080_v01.png
+instagram_ai-adoption_post03_1080x1350_v01.png
+stories_growth-rate_post01_1080x1920_v01.png
+```
+
+| Component | Rules | Examples |
+|-----------|-------|----------|
+| `platform` | `linkedin`, `instagram`, `x`, `stories` | — |
+| `topic` | lowercase, hyphens | `social-engagement`, `ai-adoption` |
+| `postNN` | sequential number | `post01`, `post02`, `post03` |
+| `WxH` | pixel dimensions | `1080x1080`, `1080x1350`, `1080x1920` |
+| `vNN` | version | `v01`, `v02` |
+
+### Reports & PDFs
+Pattern: `YYYY-MM_topic_source_vNN.pdf`
+
+```
+2026-03_social-engagement_whatiff_v01.pdf
+2026-02_ai-adoption_gartner_v01.pdf
+```
+
+### Processed Data Files
+Pattern: `topic_metric-family_vNN.csv`
+
+```
+social-engagement_by-format_v01.csv
+ai-adoption_by-sector_v01.csv
+```
+
+### Images
+Pattern: `topic_subject_orientation_source_vNN.ext`
+
+```
+social-media_team-working_landscape_unsplash_v01.jpg
+data_screen_portrait_internal_v01.png
+social-media_team-working_square_unsplash_v01.jpg  (processed crop)
+```
+
+## General Rules
+
+- **Lowercase and hyphens only**: `my-chart.svg` not `MyChart.svg` or `My Chart.svg`
+- **No spaces, special characters, or capital letters** in filenames
+- **Version suffix required on everything**: always include `_vNN` (e.g., `_v01`, `_v02`)
+- **Date prefix for time-sensitive files**: `YYYY-MM_` at the start (reports, quarterly assets)
+- **Never use** `_final`, `_FINAL`, or `_latest` — use version numbers instead
+- **Keep old versions** in the same folder; do not delete them
+
+## Version Control
+
+- `v01` is always the first working version
+- Increment to `v02` when a substantially different layout or content version is needed
+- Example sequence: `my-chart_v01.svg` → `my-chart_v02.svg` → `my-chart_v03.svg`
+- Commit history should show when/why versions changed (e.g., "Updated colors to match new palette" for v02)
+
+## Platform Export Specs
+
+Always verify dimensions before export:
+
+| Platform | Format | Dimensions |
+|----------|--------|------------|
+| LinkedIn feed | Single image | 1080 × 1080 px or 1080 × 1350 px |
+| LinkedIn carousel | Multi-page PDF | 1080 × 1080 px per slide |
+| Instagram feed | Single image | 1080 × 1080 px or 1080 × 1350 px |
+| Instagram Stories | Vertical | 1080 × 1920 px |
+| X (Twitter) | Single image | 1200 × 675 px (16:9) |
+| X Stories | Vertical | 1080 × 1920 px |
+
+## Before Moving to `Exports/`
+
+1. Verify filename matches the naming pattern
+2. Check dimensions match platform spec
+3. Confirm file is PNG at 2x resolution or higher
+4. Verify all palette colors are correct
+5. Run visual QA checklist (see [`Docs/Workflow/qa-checklist.md`](../../Docs/Workflow/qa-checklist.md))
+6. Update `Content/posts.csv` status to `exported`
+7. Move/save to `Exports/{Platform}/` folder
+
+## When in Doubt
+
+Always reference [`Docs/Workflow/naming-conventions.md`](../../Docs/Workflow/naming-conventions.md) for the authoritative naming pattern.

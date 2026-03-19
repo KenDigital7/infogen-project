@@ -1,0 +1,71 @@
+<svg width="1080" height="1080" viewBox="0 0 1080 1080" xmlns="http://www.w3.org/2000/svg">
+  <title>IFF — Cost Comparison</title>
+
+  <!-- ░░ BACKGROUND ░░ -->
+  <rect width="1080" height="1080" fill="#FFFFFF"/>
+
+  <!-- Left red accent bar -->
+  <rect x="0" y="0" width="14" height="1080" fill="#E94560"/>
+
+  <!-- ░░ TOP DARK BANNER ░░ -->
+  <rect x="0" y="0" width="1080" height="130" fill="#1A1A2E"/>
+
+  <!-- Banner eyebrow -->
+  <text x="560" y="55" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-size="22"
+        letter-spacing="6" fill="#B0B0C0">PREVENTION  VS.  PUNISHMENT</text>
+
+  <!-- Banner headline -->
+  <text x="560" y="106" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-weight="bold"
+        font-size="44" fill="#FFFFFF">THE MATH IS SIMPLE.</text>
+
+  <!-- ░░ STAT BLOCK 1: INCARCERATION ░░ -->
+  <text x="80" y="238"
+        font-family="Arial, Helvetica, sans-serif" font-size="22"
+        letter-spacing="4" fill="#B0B0C0">ANNUAL COST OF INCARCERATION</text>
+
+  <text x="80" y="408"
+        font-family="'Arial Black', Impact, Arial, sans-serif"
+        font-weight="900" font-size="196" fill="#1A1A2E">$52,843</text>
+
+  <text x="80" y="454"
+        font-family="Arial, Helvetica, sans-serif" font-size="26"
+        fill="#B0B0C0">per person · Illinois State Prisons</text>
+
+  <!-- ░░ HORIZONTAL DIVIDER ░░ -->
+  <rect x="80" y="484" width="920" height="2" fill="#B0B0C0" opacity="0.25"/>
+
+  <!-- ░░ STAT BLOCK 2: GI STIPEND ░░ -->
+  <text x="80" y="558"
+        font-family="Arial, Helvetica, sans-serif" font-size="22"
+        letter-spacing="4" fill="#B0B0C0">ANNUAL GUARANTEED INCOME STIPEND</text>
+
+  <text x="80" y="728"
+        font-family="'Arial Black', Impact, Arial, sans-serif"
+        font-weight="900" font-size="196" fill="#E94560">$6,000</text>
+
+  <text x="80" y="774"
+        font-family="Arial, Helvetica, sans-serif" font-size="26"
+        fill="#B0B0C0">per person · Chicago Future Fund</text>
+
+  <!-- ░░ RED DIVIDER ABOVE STATEMENT ░░ -->
+  <rect x="80" y="810" width="920" height="4" fill="#E94560" opacity="0.45"/>
+
+  <!-- ░░ CLOSING STATEMENT ░░ -->
+  <text x="80" y="876"
+        font-family="Arial, Helvetica, sans-serif" font-weight="bold"
+        font-size="44" fill="#1A1A2E">That's 8.8× more expensive</text>
+  <text x="80" y="930"
+        font-family="Arial, Helvetica, sans-serif" font-weight="bold"
+        font-size="44" fill="#1A1A2E">to punish than to invest.</text>
+
+  <!-- ░░ FOOTER ░░ -->
+  <rect x="80" y="978" width="920" height="1" fill="#1A1A2E" opacity="0.12"/>
+  <text x="560" y="1024" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-style="italic"
+        font-size="22" fill="#B0B0C0">Source: IL Dept. of Corrections &amp; Chicago Future Fund  ·  @eatorgchicago</text>
+
+  <!-- ░░ BOTTOM STRIPE ░░ -->
+  <rect x="0" y="1060" width="1080" height="10" fill="#E94560"/>
+</svg>

@@ -1,0 +1,62 @@
+<svg width="1080" height="1080" viewBox="0 0 1080 1080" xmlns="http://www.w3.org/2000/svg">
+  <title>IFF — Myth 1: Employment</title>
+
+  <!-- ░░ BACKGROUND ░░ -->
+  <rect width="1080" height="1080" fill="#1A1A2E"/>
+
+  <!-- Concentric circle texture -->
+  <circle cx="540" cy="430" r="520" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.05"/>
+  <circle cx="540" cy="430" r="420" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.04"/>
+  <circle cx="540" cy="430" r="320" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.03"/>
+  <circle cx="540" cy="430" r="220" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.02"/>
+
+  <!-- ░░ TOP STRIPE ░░ -->
+  <rect x="0" y="0" width="1080" height="10" fill="#E94560"/>
+
+  <!-- ░░ EYEBROW PILL ░░ -->
+  <rect x="60" y="38" width="234" height="52" rx="26" fill="#E94560"/>
+  <text x="177" y="72" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-weight="bold"
+        font-size="20" letter-spacing="3" fill="#FFFFFF">MYTH BUSTED</text>
+
+  <!-- Hashtag top-right -->
+  <text x="1020" y="72" text-anchor="end"
+        font-family="Arial, Helvetica, sans-serif" font-size="22"
+        fill="#E94560" opacity="0.85">#WHATIFF</text>
+
+  <!-- ░░ MAIN STAT ░░ -->
+  <text x="540" y="535"
+        text-anchor="middle"
+        font-family="'Arial Black', Impact, Arial, sans-serif"
+        font-weight="900" font-size="420" fill="#FFFFFF">90%</text>
+
+  <!-- ░░ RED RULE ░░ -->
+  <rect x="60" y="564" width="960" height="7" fill="#E94560"/>
+
+  <!-- ░░ HEADLINE ░░ -->
+  <text x="540" y="650" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-weight="bold"
+        font-size="52" letter-spacing="4" fill="#FFFFFF">MAINTAINED EMPLOYMENT</text>
+
+  <!-- ░░ SUBHEAD ░░ -->
+  <text x="540" y="718" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-size="32"
+        fill="#B0B0C0">Chicago Future Fund participants worked part-time</text>
+  <text x="540" y="760" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-size="32"
+        fill="#B0B0C0">or full-time throughout the entire pilot.</text>
+
+  <!-- ░░ CONTEXT LINE ░░ -->
+  <text x="540" y="832" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-size="30"
+        fill="#E94560">GI doesn't discourage work — it enables it.</text>
+
+  <!-- ░░ FOOTER ░░ -->
+  <rect x="60" y="958" width="960" height="1" fill="#FFFFFF" opacity="0.12"/>
+  <text x="540" y="1010" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-style="italic"
+        font-size="22" fill="#B0B0C0">Source: Chicago Future Fund Pilot Data  ·  @eatorgchicago</text>
+
+  <!-- ░░ BOTTOM STRIPE ░░ -->
+  <rect x="0" y="1070" width="1080" height="10" fill="#E94560"/>
+</svg>

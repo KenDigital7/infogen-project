@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <!-- FINAL EXPORT: POST-003 | Ranked Comparison | LinkedIn 1080�1080 -->
+  <rect width="1080" height="1080" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1080" height="10" fill="#E94560"/>
+
+  <text x="80" y="88" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="bold" fill="#1A1A2E">The Engagement Gap</text>
+  <text x="80" y="134" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#B0B0C0">Post format vs text-only baseline  LinkedIn &amp; Instagram</text>
+
+  <!-- Infographics  HIGHLIGHT -->
+  <text x="80" y="238" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A2E" dominant-baseline="middle">Infographics</text>
+  <rect x="340" y="216" width="572" height="44" rx="6" fill="#E94560"/>
+  <text x="924" y="238" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#E94560" dominant-baseline="middle">3.2�</text>
+
+  <text x="80" y="318" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A2E" dominant-baseline="middle">Carousel</text>
+  <rect x="340" y="296" width="500" height="44" rx="6" fill="#C8C8D8"/>
+  <text x="852" y="318" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A2E" dominant-baseline="middle">2.8�</text>
+
+  <text x="80" y="398" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A2E" dominant-baseline="middle">Video</text>
+  <rect x="340" y="376" width="375" height="44" rx="6" fill="#C8C8D8"/>
+  <text x="727" y="398" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A2E" dominant-baseline="middle">2.1�</text>
+
+  <text x="80" y="478" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A2E" dominant-baseline="middle">Static Image</text>
+  <rect x="340" y="456" width="286" height="44" rx="6" fill="#C8C8D8"/>
+  <text x="638" y="478" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A2E" dominant-baseline="middle">1.6�</text>
+
+  <text x="80" y="558" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#B0B0C0" dominant-baseline="middle">Text-only</text>
+  <rect x="340" y="536" width="179" height="44" rx="6" fill="#EBEBF0"/>
+  <text x="531" y="558" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#B0B0C0" dominant-baseline="middle">1.0� baseline</text>
+
+  <text x="80" y="638" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#B0B0C0" dominant-baseline="middle">Link Posts</text>
+  <rect x="340" y="616" width="125" height="44" rx="6" fill="#EBEBF0"/>
+  <text x="477" y="638" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#B0B0C0" dominant-baseline="middle">0.7�</text>
+
+  <!-- Callout -->
+  <rect x="80" y="718" width="920" height="116" rx="12" fill="#FFF0F3"/>
+  <text x="540" y="764" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="bold" fill="#E94560" text-anchor="middle">Infographics get 3.2� more engagement.</text>
+  <text x="540" y="806" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A2E" text-anchor="middle">Not a coincidence  they're built to stop the scroll.</text>
+
+  <text x="540" y="1020" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#B0B0C0" font-style="italic" text-anchor="middle">Source: What Iff Research, Visual Content Benchmarks 2026, p.18</text>
+  <rect x="40" y="1024" width="160" height="44" rx="4" fill="#1A1A2E"/>
+  <text x="120" y="1052" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">WHAT IFF</text>
+</svg>

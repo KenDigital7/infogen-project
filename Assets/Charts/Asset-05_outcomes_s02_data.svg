@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1080" height="1080" viewBox="0 0 1080 1080" xmlns="http://www.w3.org/2000/svg">
+<title>IFF Outcomes Data 2 of 3</title>
+<rect width="1080" height="1080" fill="#0A0A0A"/>
+<rect x="0" y="0" width="18" height="1080" fill="#8C2E1B"/>
+<rect x="18" y="0" width="24" height="1080" fill="#C44820"/>
+<rect x="42" y="0" width="34" height="1080" fill="#E87E1C"/>
+<text x="1030" y="56" text-anchor="end" font-family="'ITC Avant Garde Gothic Pro Bk','Century Gothic',sans-serif" font-size="22" fill="#9A8272">02 / 03</text>
+<text x="1030" y="90" text-anchor="end" font-family="'ITC Avant Garde Gothic Pro Md','Century Gothic',sans-serif" font-size="22" fill="#E87E1C">#WHATIFF</text>
+<text x="106" y="156" font-family="'ITC Avant Garde Gothic Pro Bk','Century Gothic',sans-serif" font-size="22" letter-spacing="5" fill="#9A8272">#WHATIFF BASIC NEEDS WERE MET?</text>
+<text x="106" y="210" font-family="'ITC Avant Garde Gothic Pro Md','Century Gothic',sans-serif" font-weight="bold" font-size="52" fill="#FFFFFF">REAL OUTCOMES.</text>
+<rect x="106" y="228" width="920" height="3" fill="#E87E1C" opacity="0.4"/>
+<rect x="0" y="246" width="18" height="236" fill="#8C2E1B"/>
+<rect x="18" y="246" width="24" height="236" fill="#C44820"/>
+<rect x="42" y="246" width="34" height="236" fill="#E87E1C"/>
+<text x="256" y="400" text-anchor="middle" font-family="'ITC Avant Garde Gothic Pro Md','Century Gothic',sans-serif" font-weight="bold" font-size="148" fill="#FFFFFF">-26%</text>
+<text x="530" y="328" font-family="'ITC Avant Garde Gothic Pro Md','Century Gothic',sans-serif" font-weight="bold" font-size="48" fill="#FFFFFF">LATE BILL</text>
+<text x="530" y="388" font-family="'ITC Avant Garde Gothic Pro Md','Century Gothic',sans-serif" font-weight="bold" font-size="48" fill="#FFFFFF">PAYMENTS</text>
+<text x="530" y="440" font-family="'ITC Avant Garde Gothic Pro Bk','Century Gothic',sans-serif" font-size="26" fill="#9A8272">Dropped from 76% to 50%</text>
+<rect x="106" y="488" width="920" height="1" fill="#9A8272" opacity="0.3"/>
+<rect x="0" y="506" width="18" height="236" fill="#8C2E1B"/>
+<rect x="18" y="506" width="24" height="236" fill="#C44820"/>
+<rect x="42" y="506" width="34" height="236" fill="#E87E1C"/>
+<text x="256" y="660" text-anchor="middle" font-family="'ITC Avant Garde Gothic Pro Md','Century Gothic',sans-serif" font-weight="bold" font-size="148" fill="#FFFFFF">-11%</text>
+<text x="530" y="588" font-family="'ITC Avant Garde Gothic Pro Md','Century Gothic',sans-serif" font-weight="bold" font-size="48" fill="#FFFFFF">HOMELESS-</text>
+<text x="530" y="648" font-family="'ITC Avant Garde Gothic Pro Md','Century Gothic',sans-serif" font-weight="bold" font-size="48" fill="#FFFFFF">NESS RATE</text>
+<text x="530" y="700" font-family="'ITC Avant Garde Gothic Pro Bk','Century Gothic',sans-serif" font-size="26" fill="#9A8272">Dropped from 35% to 24%</text>
+<rect x="106" y="748" width="920" height="1" fill="#9A8272" opacity="0.3"/>
+<rect x="0" y="766" width="18" height="236" fill="#8C2E1B"/>
+<rect x="18" y="766" width="24" height="236" fill="#C44820"/>
+<rect x="42" y="766" width="34" height="236" fill="#E87E1C"/>
+<text x="256" y="920" text-anchor="middle" font-family="'ITC Avant Garde Gothic Pro Md','Century Gothic',sans-serif" font-weight="bold" font-size="148" fill="#E87E1C">99%</text>
+<text x="530" y="848" font-family="'ITC Avant Garde Gothic Pro Md','Century Gothic',sans-serif" font-weight="bold" font-size="48" fill="#FFFFFF">REDUCED</text>
+<text x="530" y="908" font-family="'ITC Avant Garde Gothic Pro Md','Century Gothic',sans-serif" font-weight="bold" font-size="48" fill="#FFFFFF">STRESS</text>
+<text x="530" y="960" font-family="'ITC Avant Garde Gothic Pro Bk','Century Gothic',sans-serif" font-size="26" fill="#9A8272">Reported better physical well-being</text>
+<text x="540" y="1046" text-anchor="middle" font-family="'ITC Avant Garde Gothic Pro Bk','Century Gothic',sans-serif" font-style="italic" font-size="22" fill="#9A8272">Source: Chicago Future Fund Pilot Data / @eatorgchicago</text>
+</svg>

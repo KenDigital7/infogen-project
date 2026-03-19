@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <!-- ============================================================
+       TEMPLATE: linkedin_ranked-comparison_master_v01.afdesign
+       SIZE: 1080 � 1080 px | PLATFORM: LinkedIn | MODE: data-led
+       ============================================================
+       LAYER ORDER (bottom to top):
+         [group] background
+         [group] brand
+         [group] headline
+         [group] chart           � place ranked-bar or lollipop SVG here
+         [group] body            � insight callout
+         [group] source
+       ============================================================ -->
+
+  <rect id="background-fill" width="1080" height="1080" fill="#FFFFFF"/>
+  <rect id="brand-accent-bar" x="0" y="0" width="1080" height="10" fill="#E94560"/>
+
+  <!-- Zone guide: HEADLINE -->
+  <rect id="zone-headline" x="80" y="60" width="920" height="110"
+        fill="none" stroke="#1A1A2E" stroke-width="2" stroke-dasharray="12,6" rx="8"/>
+  <text x="540" y="102"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="26" fill="#1A1A2E" text-anchor="middle" opacity="0.5">HEADLINE ZONE (4452pt Bold)</text>
+  <text x="540" y="138"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="20" fill="#B0B0C0" text-anchor="middle" opacity="0.5">Subhead / intro line (24pt Regular)</text>
+
+  <!-- Zone guide: CHART (ranked bar or lollipop) -->
+  <rect id="zone-chart" x="80" y="200" width="920" height="560"
+        fill="#F8F8FA" stroke="#E94560" stroke-width="2" stroke-dasharray="12,6" rx="8"/>
+  <text x="540" y="460"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="30" fill="#E94560" text-anchor="middle" opacity="0.5">CHART ZONE</text>
+  <text x="540" y="500"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="22" fill="#B0B0C0" text-anchor="middle" opacity="0.5">Place ranked-bar.svg or lollipop.svg here</text>
+  <text x="540" y="540"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="20" fill="#B0B0C0" text-anchor="middle" opacity="0.4">from Assets/Charts/</text>
+
+  <!-- Zone guide: INSIGHT CALLOUT -->
+  <rect id="zone-body" x="80" y="790" width="920" height="90"
+        fill="none" stroke="#1A1A2E" stroke-width="2" stroke-dasharray="12,6" rx="8"/>
+  <text x="540" y="842"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="22" fill="#B0B0C0" text-anchor="middle" opacity="0.6">INSIGHT CALLOUT / BODY ZONE (2428pt Bold)</text>
+
+  <!-- Zone guide: SOURCE -->
+  <rect id="zone-source" x="80" y="900" width="800" height="48"
+        fill="none" stroke="#B0B0C0" stroke-width="1.5" stroke-dasharray="8,4" rx="4"/>
+  <text x="480" y="930"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="18" fill="#B0B0C0" text-anchor="middle" opacity="0.6">SOURCE / CITATION ZONE</text>
+
+  <!-- Zone guide: LOGO -->
+  <rect id="zone-logo" x="40" y="1020" width="160" height="48"
+        fill="none" stroke="#E0E0E0" stroke-width="1.5" stroke-dasharray="8,4" rx="4"/>
+  <text x="120" y="1050"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="16" fill="#B0B0C0" text-anchor="middle" opacity="0.6">LOGO</text>
+
+  <!-- Safe margin -->
+  <rect x="40" y="40" width="1000" height="1000"
+        fill="none" stroke="#E0E0E0" stroke-width="1" stroke-dasharray="4,8" rx="4"/>
+</svg>

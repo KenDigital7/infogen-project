@@ -1,0 +1,94 @@
+---
+description: Chart generator standards for Scripts/build_charts.py and new chart types
+globs: "**/Scripts/**/*.py"
+alwaysApply: false
+---
+
+# Chart Generator Contract
+
+The primary chart generation code lives in [`Scripts/build_charts.py`](../../Scripts/build_charts.py). Any new chart types or modifications must follow this contract.
+
+## Chart Type Registry
+
+When adding a new chart type (e.g., `waterfall`, `scatter`):
+
+1. Add the function to `CHART_FUNCTIONS` dict in `build_charts.py`
+2. Document the required CSV columns in the function docstring
+3. Update `--type` choices in argparse
+4. Add the type name to [`Docs/Workflow/naming-conventions.md`](../../Docs/Workflow/naming-conventions.md) chart-type list
+5. Test with sample data before committing
+
+Current supported types:
+- `big_number` — single stat with label
+- `ranked_bar` — horizontal bar chart
+- `before_after` — side-by-side comparison
+- `donut` — single-series donut
+- `slope` — two-point slope chart
+- `lollipop` — ranked lollipop chart
+
+## Theme & Color Enforcement
+
+- **Always** use the `theme` dict passed to chart functions. Do not hardcode hex values.
+- Theme values are loaded from [`Branding/Colors/palette.json`](../../Branding/Colors/palette.json) via `load_theme()`
+- Approved colors:
+  - `theme["highlight"]` for dominant stat/bar/point
+  - `theme["neutral"]` for secondary values or baseline
+  - `theme["accent"]` for backgrounds or advanced styling
+  - `theme["text_dark"]` and `theme["text_light"]` for text color
+- If adding a new color to the theme, update `DEFAULT_THEME` and document in `palette.md`
+
+## SVG Output Requirements
+
+Every chart function must call `save_svg(fig, out_dir, filename)`. The resulting SVG:
+
+- Must have a `viewBox` (matplotlib + savefig handles this automatically)
+- Must remain editable in Affinity Designer
+- Must not embed raster images
+- Filename must follow [`Docs/Workflow/naming-conventions.md`](../../Docs/Workflow/naming-conventions.md) pattern
+
+## CSV Input Contract
+
+Chart functions expect cleaned data in `Data/Processed/*.csv`:
+
+- Headers must be lowercase with underscores: `metric_value`, `before_value`, `label`, etc.
+- No null values in required columns; filter upstream if needed
+- Numeric values should be numbers, not strings (pandas `read_csv` with `dtype` hints if needed)
+
+## Example: Adding a New Chart Type
+
+```python
+def chart_waterfall(df, out_dir, theme, stem):
+    """Waterfall chart. Expects columns: label, value, category."""
+    if not {"label", "value", "category"}.issubset(df.columns):
+        print("  Skipping waterfall: needs 'label', 'value', 'category'.")
+        return
+
+    fig, ax = plt.subplots(figsize=(12, 8))
+    fig.patch.set_facecolor(theme["background"])
+    ax.set_facecolor(theme["background"])
+
+    # Use theme colors, not hardcoded hex
+    colors = [theme["highlight"] if val > 0 else theme["neutral"] 
+              for val in df["value"]]
+    
+    # ... build chart ...
+    
+    return save_svg(fig, out_dir, f"{stem}_waterfall.svg")
+
+# Add to CHART_FUNCTIONS
+CHART_FUNCTIONS["waterfall"] = chart_waterfall
+```
+
+## Testing New Charts
+
+Before committing:
+
+```powershell
+python Scripts/build_charts.py --type waterfall --data Data/Processed/test.csv --out Assets/Charts/
+```
+
+Verify:
+1. SVG generated without errors
+2. File is valid XML and opens in Affinity Designer
+3. Colors match palette.json
+4. Filename follows naming convention

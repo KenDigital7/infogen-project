@@ -1,0 +1,94 @@
+<svg width="1080" height="1080" viewBox="0 0 1080 1080" xmlns="http://www.w3.org/2000/svg">
+  <title>IFF — Myth 3: Recidivism</title>
+
+  <!-- ░░ SPLIT BACKGROUNDS ░░ -->
+  <!-- Full dark base -->
+  <rect width="1080" height="1080" fill="#1A1A2E"/>
+  <!-- Right half: white -->
+  <rect x="540" y="155" width="540" height="760" fill="#FFFFFF"/>
+
+  <!-- ░░ TOP STRIPE ░░ -->
+  <rect x="0" y="0" width="1080" height="10" fill="#E94560"/>
+
+  <!-- ░░ HEADER BAND (full width dark) ░░ -->
+  <rect x="0" y="10" width="1080" height="145" fill="#1A1A2E"/>
+
+  <!-- Header text -->
+  <text x="540" y="78" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-weight="bold"
+        font-size="54" letter-spacing="4" fill="#FFFFFF">BREAKING THE CYCLE</text>
+  <text x="540" y="132" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-size="28"
+        fill="#B0B0C0">Recidivism rates: Illinois vs. Guaranteed Income</text>
+
+  <!-- ░░ RED CENTER DIVIDER ░░ -->
+  <rect x="537" y="155" width="6" height="760" fill="#E94560"/>
+
+  <!-- ░░ LEFT SIDE: 40% STATEWIDE ░░ -->
+  <!-- (dark background from base rect) -->
+
+  <!-- Faint circle texture on left -->
+  <circle cx="270" cy="530" r="240" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.06"/>
+  <circle cx="270" cy="530" r="180" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.04"/>
+
+  <!-- Left eyebrow -->
+  <text x="270" y="230" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-size="20"
+        letter-spacing="4" fill="#B0B0C0" opacity="0.7">CURRENT SYSTEM</text>
+
+  <!-- 40% stat — muted to signal failure -->
+  <text x="270" y="570" text-anchor="middle"
+        font-family="'Arial Black', Impact, Arial, sans-serif"
+        font-weight="900" font-size="240" fill="#B0B0C0" opacity="0.65">40%</text>
+
+  <!-- Left labels -->
+  <text x="270" y="645" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-weight="bold"
+        font-size="34" letter-spacing="3" fill="#FFFFFF">STATEWIDE</text>
+  <text x="270" y="692" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-size="26"
+        fill="#B0B0C0">Recidivism Rate</text>
+
+  <!-- ░░ RIGHT SIDE: 3% CFF ░░ -->
+  <!-- (white background from rect above) -->
+
+  <!-- Right eyebrow -->
+  <text x="810" y="230" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-size="20"
+        letter-spacing="4" fill="#B0B0C0">GUARANTEED INCOME</text>
+
+  <!-- 3% stat — vivid red to signal success -->
+  <text x="810" y="570" text-anchor="middle"
+        font-family="'Arial Black', Impact, Arial, sans-serif"
+        font-weight="900" font-size="240" fill="#E94560">3%</text>
+
+  <!-- Right labels -->
+  <text x="810" y="645" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-weight="bold"
+        font-size="34" letter-spacing="3" fill="#1A1A2E">CHICAGO</text>
+  <text x="810" y="690" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-weight="bold"
+        font-size="34" letter-spacing="3" fill="#1A1A2E">FUTURE FUND</text>
+  <text x="810" y="737" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-size="26"
+        fill="#B0B0C0">Recidivism Rate</text>
+
+  <!-- ░░ FOOTER BAND (full width dark) ░░ -->
+  <rect x="0" y="915" width="1080" height="165" fill="#1A1A2E"/>
+
+  <!-- Footer statement -->
+  <text x="540" y="975" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-size="32"
+        fill="#FFFFFF">Financial stability removes the desperation</text>
+  <text x="540" y="1016" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-size="32"
+        fill="#FFFFFF">that often leads to illegal activity.</text>
+
+  <!-- Citation -->
+  <text x="540" y="1056" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-style="italic"
+        font-size="20" fill="#B0B0C0">Source: Chicago Future Fund Pilot Data  ·  @eatorgchicago</text>
+
+  <!-- ░░ BOTTOM STRIPE ░░ -->
+  <rect x="0" y="1070" width="1080" height="10" fill="#E94560"/>
+</svg>

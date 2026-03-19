@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <!-- Background -->
+  <rect width="1080" height="1080" fill="#FFFFFF"/>
+
+  <!-- Accent top bar -->
+  <rect x="0" y="0" width="1080" height="8" fill="#E94560"/>
+
+  <!-- Primary stat -->
+  <text x="540" y="480"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="280"
+        font-weight="bold"
+        fill="#E94560"
+        text-anchor="middle"
+        dominant-baseline="middle">72%</text>
+
+  <!-- Divider line -->
+  <line x1="180" y1="560" x2="900" y2="560" stroke="#E0E0E0" stroke-width="2"/>
+
+  <!-- Hook headline -->
+  <text x="540" y="640"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="38"
+        font-weight="bold"
+        fill="#1A1A2E"
+        text-anchor="middle">72% of marketers swear by data.</text>
+  <text x="540" y="692"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="38"
+        font-weight="bold"
+        fill="#1A1A2E"
+        text-anchor="middle">Here's what the rest are missing.</text>
+
+  <!-- Subtext -->
+  <text x="540" y="760"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="24"
+        fill="#B0B0C0"
+        text-anchor="middle">Data-driven campaigns outperform non-data campaigns by 24 pts</text>
+
+  <!-- Source footer -->
+  <text x="540" y="1020"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="20"
+        fill="#B0B0C0"
+        font-style="italic"
+        text-anchor="middle">Source: What Iff Research (2026)</text>
+
+  <!-- Logo placeholder -->
+  <rect x="40" y="1030" width="120" height="32" rx="4" fill="none" stroke="#E0E0E0" stroke-width="1.5"/>
+  <text x="100" y="1052"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="16"
+        fill="#B0B0C0"
+        text-anchor="middle">LOGO</text>
+</svg>

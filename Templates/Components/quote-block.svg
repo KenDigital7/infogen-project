@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="200" viewBox="0 0 920 200">
+  <!-- QUOTE BLOCK COMPONENT
+       Usage: For image-led or text-led posts that feature a pull quote.
+       Edit the quote text, attribution, and left bar colour.
+  -->
+  <!-- Left accent bar -->
+  <rect x="0" y="0" width="8" height="200" rx="4" fill="#E94560"/>
+
+  <!-- Quote text -->
+  <text x="40" y="70"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="34"
+        font-weight="bold"
+        fill="#1A1A2E">"The data doesn't lie  visual content</text>
+  <text x="40" y="120"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="34"
+        font-weight="bold"
+        fill="#1A1A2E">is now the baseline, not the bonus."</text>
+
+  <!-- Attribution -->
+  <text x="40" y="174"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="22"
+        fill="#B0B0C0"> Name, Title, Company</text>
+</svg>

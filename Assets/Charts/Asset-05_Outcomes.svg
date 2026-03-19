@@ -1,0 +1,111 @@
+<svg width="1080" height="1350" viewBox="0 0 1080 1350" xmlns="http://www.w3.org/2000/svg">
+  <title>IFF — Outcomes Summary</title>
+
+  <!-- ░░ BACKGROUND ░░ -->
+  <rect width="1080" height="1350" fill="#FFFFFF"/>
+
+  <!-- ░░ TOP STRIPE ░░ -->
+  <rect x="0" y="0" width="1080" height="10" fill="#E94560"/>
+
+  <!-- ░░ HEADER BAND ░░ -->
+  <rect x="0" y="10" width="1080" height="200" fill="#1A1A2E"/>
+
+  <!-- Header eyebrow -->
+  <text x="540" y="72" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-size="22"
+        letter-spacing="5" fill="#B0B0C0">#WHATIFF BASIC NEEDS WERE MET?</text>
+
+  <!-- Header headline -->
+  <text x="540" y="134" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-weight="bold"
+        font-size="54" fill="#FFFFFF">REAL OUTCOMES.</text>
+
+  <!-- Header subtext -->
+  <text x="540" y="188" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-size="26"
+        fill="#B0B0C0">Chicago Future Fund Pilot Data</text>
+
+  <!-- ░░░░░░░░░░░░░░░░░░ -->
+  <!-- OUTCOME ROW 1: BILLS -->
+  <!-- ░░░░░░░░░░░░░░░░░░ -->
+
+  <!-- Left red accent bar -->
+  <rect x="0" y="210" width="14" height="330" fill="#E94560"/>
+
+  <!-- Large stat: left column, centered at x=250 -->
+  <text x="260" y="430" text-anchor="middle"
+        font-family="'Arial Black', Impact, Arial, sans-serif"
+        font-weight="900" font-size="155" fill="#1A1A2E">-26%</text>
+
+  <!-- Right column: label + context -->
+  <text x="520" y="324"
+        font-family="Arial, Helvetica, sans-serif" font-weight="bold"
+        font-size="50" fill="#1A1A2E">LATE BILL</text>
+  <text x="520" y="386"
+        font-family="Arial, Helvetica, sans-serif" font-weight="bold"
+        font-size="50" fill="#1A1A2E">PAYMENTS</text>
+  <text x="520" y="440"
+        font-family="Arial, Helvetica, sans-serif" font-size="28"
+        fill="#B0B0C0">Dropped from 76% to 50%</text>
+
+  <!-- Row divider -->
+  <rect x="80" y="548" width="920" height="1" fill="#B0B0C0" opacity="0.4"/>
+
+  <!-- ░░░░░░░░░░░░░░░░░░ -->
+  <!-- OUTCOME ROW 2: HOUSING -->
+  <!-- ░░░░░░░░░░░░░░░░░░ -->
+
+  <!-- Left red accent bar -->
+  <rect x="0" y="570" width="14" height="330" fill="#E94560"/>
+
+  <!-- Large stat -->
+  <text x="260" y="790" text-anchor="middle"
+        font-family="'Arial Black', Impact, Arial, sans-serif"
+        font-weight="900" font-size="155" fill="#1A1A2E">-11%</text>
+
+  <!-- Right column -->
+  <text x="520" y="684"
+        font-family="Arial, Helvetica, sans-serif" font-weight="bold"
+        font-size="50" fill="#1A1A2E">HOMELESS-</text>
+  <text x="520" y="746"
+        font-family="Arial, Helvetica, sans-serif" font-weight="bold"
+        font-size="50" fill="#1A1A2E">NESS RATE</text>
+  <text x="520" y="800"
+        font-family="Arial, Helvetica, sans-serif" font-size="28"
+        fill="#B0B0C0">Dropped from 35% to 24%</text>
+
+  <!-- Row divider -->
+  <rect x="80" y="908" width="920" height="1" fill="#B0B0C0" opacity="0.4"/>
+
+  <!-- ░░░░░░░░░░░░░░░░░░ -->
+  <!-- OUTCOME ROW 3: STRESS -->
+  <!-- ░░░░░░░░░░░░░░░░░░ -->
+
+  <!-- Left red accent bar -->
+  <rect x="0" y="930" width="14" height="330" fill="#E94560"/>
+
+  <!-- Large stat: red because it's the most positive finding -->
+  <text x="260" y="1148" text-anchor="middle"
+        font-family="'Arial Black', Impact, Arial, sans-serif"
+        font-weight="900" font-size="155" fill="#E94560">99%</text>
+
+  <!-- Right column -->
+  <text x="520" y="1044"
+        font-family="Arial, Helvetica, sans-serif" font-weight="bold"
+        font-size="50" fill="#1A1A2E">REDUCED</text>
+  <text x="520" y="1106"
+        font-family="Arial, Helvetica, sans-serif" font-weight="bold"
+        font-size="50" fill="#1A1A2E">STRESS</text>
+  <text x="520" y="1160"
+        font-family="Arial, Helvetica, sans-serif" font-size="28"
+        fill="#B0B0C0">Reported better physical well-being</text>
+
+  <!-- ░░ FOOTER ░░ -->
+  <rect x="80" y="1282" width="920" height="1" fill="#1A1A2E" opacity="0.12"/>
+  <text x="540" y="1324" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-style="italic"
+        font-size="22" fill="#B0B0C0">Source: Chicago Future Fund Pilot Data  ·  @eatorgchicago</text>
+
+  <!-- ░░ BOTTOM STRIPE ░░ -->
+  <rect x="0" y="1340" width="1080" height="10" fill="#E94560"/>
+</svg>

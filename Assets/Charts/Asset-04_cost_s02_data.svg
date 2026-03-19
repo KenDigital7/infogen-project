@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1080" height="1080" viewBox="0 0 1080 1080" xmlns="http://www.w3.org/2000/svg">
+<title>IFF Cost Data 2 of 3</title>
+<rect width="1080" height="1080" fill="#0A0A0A"/>
+<rect x="0" y="0" width="18" height="1080" fill="#8C2E1B"/>
+<rect x="18" y="0" width="24" height="1080" fill="#C44820"/>
+<rect x="42" y="0" width="34" height="1080" fill="#E87E1C"/>
+<text x="1030" y="56" text-anchor="end" font-family="'ITC Avant Garde Gothic Pro Bk','Century Gothic',sans-serif" font-size="22" fill="#9A8272">02 / 03</text>
+<text x="1030" y="90" text-anchor="end" font-family="'ITC Avant Garde Gothic Pro Md','Century Gothic',sans-serif" font-size="22" fill="#E87E1C">#WHATIFF</text>
+<text x="106" y="156" font-family="'ITC Avant Garde Gothic Pro Bk','Century Gothic',sans-serif" font-size="22" letter-spacing="6" fill="#9A8272">PREVENTION VS. PUNISHMENT</text>
+<text x="106" y="212" font-family="'ITC Avant Garde Gothic Pro Md','Century Gothic',sans-serif" font-weight="bold" font-size="52" fill="#FFFFFF">THE MATH IS SIMPLE.</text>
+<rect x="106" y="232" width="920" height="3" fill="#E87E1C" opacity="0.4"/>
+<text x="106" y="310" font-family="'ITC Avant Garde Gothic Pro Bk','Century Gothic',sans-serif" font-size="22" letter-spacing="4" fill="#9A8272">ANNUAL COST OF INCARCERATION</text>
+<text x="106" y="476" font-family="'ITC Avant Garde Gothic Pro Md','Century Gothic',sans-serif" font-weight="bold" font-size="190" fill="#FFFFFF">$52,843</text>
+<text x="106" y="522" font-family="'ITC Avant Garde Gothic Pro Bk','Century Gothic',sans-serif" font-size="26" fill="#9A8272">per person / Illinois State Prisons</text>
+<rect x="106" y="552" width="920" height="2" fill="#9A8272" opacity="0.2"/>
+<text x="106" y="624" font-family="'ITC Avant Garde Gothic Pro Bk','Century Gothic',sans-serif" font-size="22" letter-spacing="4" fill="#9A8272">ANNUAL GUARANTEED INCOME STIPEND</text>
+<text x="106" y="790" font-family="'ITC Avant Garde Gothic Pro Md','Century Gothic',sans-serif" font-weight="bold" font-size="190" fill="#E87E1C">$6,000</text>
+<text x="106" y="836" font-family="'ITC Avant Garde Gothic Pro Bk','Century Gothic',sans-serif" font-size="26" fill="#9A8272">per person / Chicago Future Fund</text>
+<rect x="106" y="868" width="920" height="4" fill="#E87E1C" opacity="0.35"/>
+<text x="106" y="934" font-family="'ITC Avant Garde Gothic Pro Md','Century Gothic',sans-serif" font-weight="bold" font-size="42" fill="#FFFFFF">That is 8.8x more expensive</text>
+<text x="106" y="982" font-family="'ITC Avant Garde Gothic Pro Md','Century Gothic',sans-serif" font-weight="bold" font-size="42" fill="#FFFFFF">to punish than to invest.</text>
+<text x="540" y="1046" text-anchor="middle" font-family="'ITC Avant Garde Gothic Pro Bk','Century Gothic',sans-serif" font-style="italic" font-size="22" fill="#9A8272">Source: IL Dept. of Corrections and Chicago Future Fund / @eatorgchicago</text>
+</svg>
